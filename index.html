@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Henrique · Desenvolvimento de Sistemas</title>
+  <meta name="description" content="Carlos Henrique, estudante de Desenvolvimento de Sistemas no SENAI Taubaté. Compass (3º lugar nacional no Grand Prix SENAI 2026), NutriGuard, Atlas e outros projetos." />
+  <meta property="og:title" content="Carlos Henrique · Desenvolvimento de Sistemas" />
+  <meta property="og:description" content="Sistemas web, mobile e IoT. 3º lugar nacional no Grand Prix SENAI 2026 com o Compass." />
+  <meta property="og:image" content="assets/compass-mapa.webp" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23f3efe6'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%237b2cbf' font-family='monospace' font-weight='700'>ch</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#trabalhos">Pular para os trabalhos</a>
+
+  <header class="top">
+    <a href="#inicio" class="top__name">Carlos Henrique</a>
+    <nav class="top__nav" aria-label="Seções">
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#outros">Outros</a>
+      <a href="#ano">2026</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- ABERTURA -->
+    <section class="intro wrap">
+      <div class="intro__text">
+        <p class="label">Desenvolvimento de Sistemas · SENAI Taubaté</p>
+        <h1>“Eu gosto de <em>desenvolver coisas.</em>”</h1>
+        <p class="intro__lead">
+          Sites, apps, sistemas que conversam com sensor e até um jogo no Roblox. Se dá para construir,
+          eu quero entender como funciona e fazer funcionar. Hoje trabalho mais com React, Flutter e Supabase.
+        </p>
+        <div class="intro__links">
+          <a class="link-arrow" href="#trabalhos">Ver os trabalhos</a>
+          <a class="link-plain" href="https://github.com/carloshenrique54" target="_blank" rel="noopener">GitHub</a>
+          <a class="link-plain" href="https://www.linkedin.com/in/carlos-henrique54/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link-plain" href="mailto:carlossantos.ch84@gmail.com">E-mail</a>
+        </div>
+      </div>
+
+      <figure class="portrait">
+        <img src="https://avatars.githubusercontent.com/carloshenrique54?s=460" width="460" height="460" alt="Foto de Carlos Henrique" />
+        <figcaption>
+          <span>Carlos Henrique</span>
+          <span class="mono">dev · SENAI Taubaté</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="award wrap" aria-label="Grand Prix SENAI 2026">
+      <div class="award__text">
+        <span class="award__place">3<span class="ord">º</span></span>
+        <div>
+          <h2>lugar nacional no Grand Prix SENAI de Inovação 2026</h2>
+          <p>Com o <strong>Compass</strong>, sistema de logística portuária criado em resposta a um desafio proposto pela <strong>Vale</strong>. Mais sobre ele logo abaixo.</p>
+        </div>
+      </div>
+      <figure class="medal">
+        <img src="assets/medalha-grand-prix.webp" width="680" height="1170" alt="Medalha de bronze do Grand Prix SENAI de Inovação" loading="lazy" />
+        <figcaption class="mono">medalha de bronze · 2026</figcaption>
+      </figure>
+    </section>
+
+    <!-- TRABALHOS -->
+    <section id="trabalhos" class="works">
+      <div class="wrap section-title">
+        <p class="label">Trabalhos selecionados</p>
+        <h2>Três projetos, com o problema, o que foi feito e as decisões por trás.</h2>
+      </div>
+
+      <!-- COMPASS -->
+      <article class="case wrap" id="compass">
+        <header class="case__head">
+          <span class="case__num">01</span>
+          <div>
+            <h3>Compass</h3>
+            <p class="case__kicker">Gestão logística para o Porto Ponta da Madeira · Grand Prix SENAI 2026</p>
+          </div>
+          <ul class="case__meta mono">
+            <li>Web</li><li>2026</li><li>3º lugar nacional</li>
+          </ul>
+        </header>
+
+        <figure class="shot">
+          <div class="shot__bar"><i></i><i></i><i></i><span>compass-three-alpha.vercel.app</span></div>
+          <img src="assets/compass-mapa.webp" width="1600" height="800" alt="Mapa operacional do Compass com rotas ativas, pontos fixos e áreas interditadas no porto" loading="lazy" />
+        </figure>
+        <div class="shot-row">
+          <figure class="shot shot--small">
+            <img src="assets/compass-dashboard.webp" width="1600" height="800" alt="Dashboard do Compass com veículos ativos, alertas e atividade recente" loading="lazy" />
+            <figcaption class="mono">Dashboard com alertas prioritários</figcaption>
+          </figure>
+          <figure class="shot shot--small">
+            <img src="assets/compass-rotas.webp" width="1600" height="800" alt="Lista de rotas do Compass com rotas atrasadas" loading="lazy" />
+            <figcaption class="mono">Gestão de rotas e atrasos</figcaption>
+          </figure>
+        </div>
+
+        <div class="case__cols">
+          <div>
+            <h4>O problema</h4>
+            <p>A Vale propôs organizar a operação de um porto em que frota, rotas, cargas e bloqueios eram acompanhados à mão e em lugares diferentes.</p>
+          </div>
+          <div>
+            <h4>O que foi feito</h4>
+            <p>Um painel único com mapa operacional, gestão de rotas, veículos, operadores, estoque, pontos interditados e relatórios. Quando uma rota estoura o prazo, ela aparece como atrasada e entra no feed de alertas.</p>
+          </div>
+          <div>
+            <h4>Decisões</h4>
+            <p>TypeScript para manter os sete módulos conversando com os mesmos tipos. Leaflet com OpenStreetMap no mapa, para desenhar o perímetro do porto, as rotas e as áreas bloqueadas sem depender de API paga.</p>
+          </div>
+        </div>
+
+        <footer class="case__foot">
+          <p class="mono">React · TypeScript · Vite · Leaflet · Vercel</p>
+          <div>
+            <a class="link-arrow" href="https://compass-three-alpha.vercel.app/" target="_blank" rel="noopener">Abrir o sistema</a>
+            <a class="link-plain" href="https://github.com/carloshenrique54/Compass" target="_blank" rel="noopener">Código</a>
+          </div>
+        </footer>
+      </article>
+
+      <!-- NUTRIGUARD -->
+      <article class="case wrap" id="nutriguard">
+        <header class="case__head">
+          <span class="case__num">02</span>
+          <div>
+            <h3>NutriGuard</h3>
+            <p class="case__kicker">Telemetria de frotas que transportam cargas sensíveis · projeto em equipe de três</p>
+          </div>
+          <ul class="case__meta mono">
+            <li>Mobile + IoT</li><li>2026</li><li>Flutter</li>
+          </ul>
+        </header>
+
+        <figure class="flow" aria-label="Como um alerta nasce no NutriGuard">
+          <p class="flow__title mono">Como um alerta nasce no NutriGuard</p>
+          <ol class="flow__steps">
+            <li>
+              <span class="mono">sensor</span>
+              <strong>ESP32 no caminhão</strong>
+              <small>temperatura, umidade, vibração, porta aberta, GPS e bateria</small>
+            </li>
+            <li>
+              <span class="mono">tabela</span>
+              <strong>medicoes</strong>
+              <small>cada leitura entra no PostgreSQL do Supabase</small>
+            </li>
+            <li class="is-key">
+              <span class="mono">trigger</span>
+              <strong>trg_alertas_da_medicao</strong>
+              <small>compara com os limites do dispositivo e só dispara quando a condição começa</small>
+            </li>
+            <li>
+              <span class="mono">tabela</span>
+              <strong>ocorrencias</strong>
+              <small>tipo, valor registrado e limite configurado</small>
+            </li>
+            <li>
+              <span class="mono">app</span>
+              <strong>Gerente da frota</strong>
+              <small>vê o alerta no Flutter; o RLS garante que só da própria frota</small>
+            </li>
+          </ol>
+        </figure>
+
+        <div class="case__cols">
+          <div>
+            <h4>O problema</h4>
+            <p>Carga que não pode esquentar, molhar ou levar pancada precisa ser vigiada durante a viagem inteira, e o aviso tem que chegar a quem pode agir, não a todo mundo.</p>
+          </div>
+          <div>
+            <h4>O que foi feito</h4>
+            <p>App em Flutter para web e celular, com três cargos: o administrador cadastra frotas e dispositivos, o gerente acompanha a própria frota e o operador inicia e encerra viagens, com relatório de parada.</p>
+          </div>
+          <div>
+            <h4>Decisões</h4>
+            <p>As permissões ficam no banco (Row Level Security), não só na interface. O alerta é gerado por trigger e só quando a leitura sai do limite, para não criar uma ocorrência nova a cada envio do sensor.</p>
+          </div>
+        </div>
+
+        <footer class="case__foot">
+          <p class="mono">Flutter · Dart · Supabase · PostgreSQL · ESP32</p>
+          <div>
+            <a class="link-arrow" href="https://github.com/carloshenrique54/Nutriguard" target="_blank" rel="noopener">Código</a>
+          </div>
+        </footer>
+      </article>
+
+      <!-- ATLAS -->
+      <article class="case wrap" id="atlas">
+        <header class="case__head">
+          <span class="case__num">03</span>
+          <div>
+            <h3>Atlas</h3>
+            <p class="case__kicker">Gestão de tarefas e equipes para pequenas empresas e startups</p>
+          </div>
+          <ul class="case__meta mono">
+            <li>Web</li><li>2026</li><li>2 aplicações</li>
+          </ul>
+        </header>
+
+        <div class="pair">
+          <figure class="shot">
+            <div class="shot__bar"><i></i><i></i><i></i><span>Atlas · site</span></div>
+            <img src="assets/atlas-site.webp" width="1440" height="900" alt="Página inicial do site do Atlas" loading="lazy" />
+          </figure>
+          <figure class="shot">
+            <div class="shot__bar"><i></i><i></i><i></i><span>Atlas-Dash · painel</span></div>
+            <img src="assets/atlas-dash.webp" width="1440" height="900" alt="Dashboard do Atlas-Dash com tarefas, progresso da equipe e gráfico por colaborador" loading="lazy" />
+          </figure>
+        </div>
+        <p class="note mono">Painel rodando com dados de demonstração.</p>
+
+        <div class="case__cols">
+          <div>
+            <h4>O problema</h4>
+            <p>Empresa pequena costuma organizar tarefas em planilha e mensagem. Os sistemas de gestão que existem são caros ou complicados para quem está começando.</p>
+          </div>
+          <div>
+            <h4>O que foi feito</h4>
+            <p>Duas aplicações: o site, onde a empresa ou startup se cadastra e escolhe o plano, e o painel, com dashboard, tarefas e subtarefas, agenda, projetos, equipe e relatórios.</p>
+          </div>
+          <div>
+            <h4>Decisões</h4>
+            <p>Separar o site do painel deixou cada um com seu deploy. O dono vê a empresa inteira; o funcionário entra com o código de convite da empresa e vê só as tarefas atribuídas a ele.</p>
+          </div>
+        </div>
+
+        <footer class="case__foot">
+          <p class="mono">React 19 · Vite · Supabase · Recharts · Framer Motion</p>
+          <div>
+            <a class="link-arrow" href="https://github.com/carloshenrique54/Atlas-Dash" target="_blank" rel="noopener">Código do painel</a>
+            <a class="link-plain" href="https://github.com/carloshenrique54/Atlas" target="_blank" rel="noopener">Código do site</a>
+          </div>
+        </footer>
+      </article>
+    </section>
+
+    <!-- OUTROS -->
+    <section id="outros" class="others wrap">
+      <div class="section-title">
+        <p class="label">Outros projetos</p>
+        <h2>Menores, mais experimentais ou ainda em andamento.</h2>
+      </div>
+
+      <div class="mini-grid">
+        <a class="mini" href="https://github.com/carloshenrique54/AeroCar" target="_blank" rel="noopener">
+          <div class="mini__img mini__img--dark"><img src="assets/aerocar.webp" alt="Render do AeroCar" loading="lazy" /></div>
+          <h3>AeroCar</h3>
+          <p>Plataforma de um carro voador: um ESP32 simulado no Wokwi manda altitude, inclinação e bateria a cada segundo, e a cabine mostra tudo ao vivo, com gráficos em SVG feitos do zero.</p>
+          <span class="mono">React · Supabase Realtime · ESP32</span>
+        </a>
+        <a class="mini" href="https://github.com/carloshenrique54/STEAL-AN-ALIEN" target="_blank" rel="noopener">
+          <div class="mini__img mini__img--ink"><img src="assets/steal-an-alien.webp" alt="Logo do jogo STEAL AN ALIEN!" loading="lazy" /></div>
+          <h3>STEAL AN ALIEN! <small class="mono">em andamento</small></h3>
+          <p>Jogo de Roblox para 8 jogadores: caçar aliens pelo mapa, fazer mutações no laboratório e invadir a base dos outros. O servidor valida toda ação; a lógica pura tem testes.</p>
+          <span class="mono">Luau · Rojo · Fusion · Lune</span>
+        </a>
+        <a class="mini" href="https://github.com/carloshenrique54/XP-Music" target="_blank" rel="noopener">
+          <div class="mini__img"><img src="assets/xpmusic.webp" alt="Capa de playlist do XP Music" loading="lazy" /></div>
+          <h3>XP Music</h3>
+          <p>Streaming focado em indie, com catálogo vindo da API do Deezer, player com fila, playlists salvas e endereço preenchido pelo CEP. Também tem versão em Flutter.</p>
+          <span class="mono">React · Supabase · Deezer API</span>
+        </a>
+      </div>
+
+      <ul class="list">
+        <li><a href="https://github.com/carloshenrique54/Atividade-de-Revisao-React" target="_blank" rel="noopener"><b>Power Aura</b><span>Torneio de personagens com ranking, votação e exportação em CSV</span><em class="mono">React · Supabase</em></a></li>
+        <li><a href="https://github.com/carloshenrique54/Agenda" target="_blank" rel="noopener"><b>Agenda</b><span>Tarefas com login, senha criptografada e recuperação por e-mail</span><em class="mono">PHP · MySQL</em></a></li>
+        <li><a href="https://github.com/carloshenrique54/Atividade---Taskflow" target="_blank" rel="noopener"><b>TaskFlow</b><span>Organizador de tarefas com área de administração, feito para a aula de casos de teste</span><em class="mono">PHP · PDO</em></a></li>
+        <li><a href="https://github.com/carloshenrique54/Pokedex" target="_blank" rel="noopener"><b>Pokédex</b><span>Consumo da PokéAPI com cadastro, edição e relatório</span><em class="mono">React</em></a></li>
+        <li><a href="https://github.com/carloshenrique54/Atividade-IoT" target="_blank" rel="noopener"><b>Atividades de IoT</b><span>Painéis para cadastro, controle de dispositivos e leitura de sensores em JSON</span><em class="mono">JS · Supabase</em></a></li>
+        <li><a href="https://github.com/carloshenrique54/NotebookLM-JavaScript" target="_blank" rel="noopener"><b>Caderno de JS moderno</b><span>Guia de estudos de ES6+ montado no NotebookLM, desafio da DIO</span><em class="mono">DIO</em></a></li>
+      </ul>
+    </section>
+
+    <!-- 2026 -->
+    <section id="ano" class="year wrap">
+      <div class="section-title">
+        <p class="label">2026, mês a mês</p>
+        <h2>O ano pelo histórico do GitHub.</h2>
+      </div>
+      <ol class="months">
+        <li><span class="mono">mai</span><p><b>Compass</b> no Grand Prix SENAI. Terminou em 3º lugar no Brasil.</p></li>
+        <li><span class="mono">jun</span><p><b>Atlas</b> e <b>Atlas-Dash</b>, <b>XP Music</b> em React e em Flutter, e o começo do <b>NutriGuard</b>.</p></li>
+        <li><span class="mono">jul</span><p>Revisões de React e Flutter: <b>Power Aura</b> e <b>Pokédex</b>. <b>Agenda</b> em PHP puro.</p></li>
+        <li><span class="mono">ago</span><p>Atividades de <b>IoT</b>: leitura de sensores e controle de dispositivos pela web.</p></li>
+        <li><span class="mono">nov</span><p><b>NutriGuard</b> entregue, <b>AeroCar</b> apresentado no Projeto Integrador e <b>TaskFlow</b> para a aula de testes.</p></li>
+        <li class="is-now"><span class="mono">dez</span><p>Agora: <b>STEAL AN ALIEN!</b>, um jogo multiplayer no Roblox.</p></li>
+      </ol>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="about wrap">
+      <div class="section-title">
+        <p class="label">Sobre</p>
+        <h2>Estudante técnico, com foco em back-end, web e IoT.</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>Faço o técnico em Desenvolvimento de Sistemas no SENAI Taubaté. Quase tudo o que está aqui nasceu de um desafio de aula ou de competição e foi além do que o enunciado pedia, como colocar o ESP32 para conversar com o app ou levar as permissões para dentro do banco.</p>
+          <p>Gosto de trabalhar em equipe e de entender o problema antes de abrir o editor. Estou procurando estágio em desenvolvimento.</p>
+        </div>
+        <dl class="skills">
+          <div><dt class="mono">Front-end</dt><dd>React, TypeScript, JavaScript, HTML, CSS</dd></div>
+          <div><dt class="mono">Mobile</dt><dd>Flutter, Dart</dd></div>
+          <div><dt class="mono">Dados</dt><dd>Supabase, PostgreSQL, RLS, MySQL</dd></div>
+          <div><dt class="mono">Back-end</dt><dd>PHP, Python</dd></div>
+          <div><dt class="mono">IoT e jogos</dt><dd>ESP32, Wokwi, C++, Luau</dd></div>
+          <div><dt class="mono">Ferramentas</dt><dd>Git, Figma, Vercel, Trello, Miro</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact wrap">
+      <p class="label">Contato</p>
+      <a class="contact__mail" href="mailto:carlossantos.ch84@gmail.com">carlossantos.ch84@gmail.com</a>
+      <p class="contact__links">
+        <a href="https://www.linkedin.com/in/carlos-henrique54/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/carloshenrique54" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="bottom wrap mono">
+    <span>Carlos Henrique · <span id="ano-atual">2026</span></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
